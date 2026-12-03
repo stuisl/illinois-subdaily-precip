@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Illinois Sub-Daily Precipitation Records"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Tuisl
+    given-names: Sophia
+    affiliation: "Illinois State Water Survey, University of Illinois Urbana-Champaign"
+  - family-names: Ford
+    given-names: Trent
+    affiliation: "Illinois State Water Survey, University of Illinois Urbana-Champaign"
+  - family-names: Lincoln
+    given-names: W. Scott
+    affiliation: "National Weather Service, Chicago, Illinois"
+repository-code: "https://github.com/YOUR-USERNAME/illinois-subdaily-precip"
+abstract: >-
+  Python scripts that process hourly precipitation data from the NWS COOP, ISWS
+  Illinois Climate Network, and ASOS/AWOS networks and find the largest rainfall
+  totals at 17 durations from 1 to 72 hours, used to propose candidate sub-daily
+  rainfall records for Illinois.
+keywords:
+  - precipitation
+  - sub-daily rainfall
+  - extremes
+  - Illinois
