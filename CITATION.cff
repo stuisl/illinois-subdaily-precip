@@ -14,7 +14,7 @@ authors:
   - family-names: Lincoln
     given-names: W. Scott
     affiliation: "National Weather Service, Chicago, Illinois"
-repository-code: "https://github.com/YOUR-USERNAME/illinois-subdaily-precip"
+repository-code: "https://github.com/stuisl/illinois-subdaily-precip"
 abstract: >-
   Python scripts that process hourly precipitation data from the NWS COOP, ISWS
   Illinois Climate Network, and ASOS/AWOS networks and find the largest rainfall
