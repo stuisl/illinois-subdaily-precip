@@ -100,7 +100,7 @@ Historical Observing Metadata Repository (HOMR) and GHCN-Daily station list.
 
 See `CITATION.cff`, or cite as:
 
-> Tuisl, S., Ford, T., & Lincoln, W. S. (2026). *Illinois sub-daily precipitation records* (Version 1.0.0) [Computer software]. https://doi.org/XX.XXXX/zenodo.XXXXXXX
+> Tuisl, S., Ford, T., & Lincoln, W. S. (2026). *Illinois sub-daily precipitation records* (Version 1.0.0) [Computer software]. https://doi.org/10.5281/zenodo.24802178
 
 ## Authors
 
